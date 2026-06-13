@@ -1,0 +1,71 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="128dp"
+    android:height="128dp"
+    android:viewportWidth="128"
+    android:viewportHeight="128">
+
+    <!-- Background dark gradient circle representing space & cosmic aura -->
+    <path
+        android:pathData="M64,64m-60,0a60,60 0,1 1,120 0a60,60 0,1 1,-120 0"
+        android:fillColor="#0B091B"/>
+
+    <!-- Subtle outer aura glow ring -->
+    <path
+        android:pathData="M64,64m-48,0a48,48 0,1 1,96 0a48,48 0,1 1,-96 0"
+        android:strokeColor="#4F46E5"
+        android:strokeWidth="1.5"
+        android:fillColor="#00000000"
+        android:strokeAlpha="0.6"/>
+
+    <!-- Inner futuristic digital aura rings -->
+    <path
+        android:pathData="M64,64m-38,0a38,38 0,1 1,76 0a38,38 0,1 1,-76 0"
+        android:strokeColor="#8B5CF6"
+        android:strokeWidth="2.5"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round"
+        android:strokeAlpha="0.8"/>
+
+    <!-- Segmented futuristic tech indicators -->
+    <path
+        android:pathData="M64,16 L64,24"
+        android:strokeColor="#D946EF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M64,104 L64,112"
+        android:strokeColor="#D946EF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M16,64 L24,64"
+        android:strokeColor="#06B6D4"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M104,64 L112,64"
+        android:strokeColor="#06B6D4"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"/>
+
+    <!-- Main central glowing logo emblem: Overlapping infinity/energy waves -->
+    <!-- Left wave lobe -->
+    <path
+        android:pathData="M64,64 C50,50 38,64 50,76 C62,88 66,64 64,64 Z"
+        android:fillColor="#AA3B82F6"/> <!-- translucent cyan-blue -->
+
+    <!-- Right wave lobe -->
+    <path
+        android:pathData="M64,64 C78,78 90,64 78,52 C66,40 62,64 64,64 Z"
+        android:fillColor="#AA8B5CF6"/> <!-- translucent premium purple -->
+
+    <!-- Center core node -->
+    <path
+        android:pathData="M64,64m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0"
+        android:fillColor="#EC4899"/> <!-- magenta core -->
+
+    <!-- Center core pure light spec -->
+    <path
+        android:pathData="M64,64m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0"
+        android:fillColor="#FFFFFF"/>
+</vector>

@@ -1,0 +1,212 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="140dp"
+    android:viewportWidth="320"
+    android:viewportHeight="140">
+
+    <!-- Outer Cerebrum Shell - Exquisite realistic anatomical curve -->
+    <path
+        android:pathData="M70,30 C50,28 35,38 32,55 C29,66 32,76 40,84 C38,89 42,97 50,99 C58,100 64,95 68,90 C72,94 80,94 84,88 C90,82 92,72 90,60 C88,42 82,32 70,30 Z"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+
+    <!-- Cerebellum at the bottom-back (lower right) -->
+    <path
+        android:pathData="M70,90 C71,96 76,102 82,102 C89,102 93,96 90,88 C87,83 78,82 70,90"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+    
+    <!-- Cerebellum fine horizontal parallel texturing / lines -->
+    <path
+        android:pathData="M73,92 Q80,90 86,93 M74,95 Q81,93 88,96 M77,98 Q82,96 86,99"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Brain Stem extending down -->
+    <path
+        android:pathData="M65,92 L63,112"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="4"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M69,91 L68,111"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="3"
+        android:strokeLineCap="round" />
+
+    <!-- Internal folds/sulci (Cerebral Cortex Gyri) -->
+    <!-- Lateral Sulcus (Sylvian Fissure) dividing frontal/temporal -->
+    <path
+        android:pathData="M40,70 C52,70 65,65 74,58"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+        
+    <!-- Central Sulcus & Precentral/Postcentral gyri (top middle) -->
+    <path
+        android:pathData="M60,31 C59,42 61,48 58,58"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M68,32 C67,40 68,46 65,54"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Frontal Lobe folds (left area) -->
+    <path
+        android:pathData="M42,42 C48,44 50,38 52,35 M36,54 C44,53 46,47 54,48 M34,63 C40,64 43,60 41,56"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Temporal Lobe folds (bottom-left/middle area) -->
+    <path
+        android:pathData="M43,76 C48,82 56,82 62,80 M48,86 C54,91 60,86 64,83 M52,73 C58,74 62,71 65,74"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Parietal Lobe folds (top-right/middle area) -->
+    <path
+        android:pathData="M78,36 C77,44 72,48 76,54 M74,40 C80,44 82,48 83,56"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Occipital Lobe folds (rightmost area) -->
+    <path
+        android:pathData="M88,60 C82,62 82,68 85,73 C86,75 80,78 77,74 M84,66 C80,68 76,64 72,66"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- BRANDING TYPOGRAPHY: "AURA AI" (X: 115, Y_baseline: 68, Height: 24, strokeWidth: 5.5) -->
+    <!-- A -->
+    <path
+        android:pathData="M115,68 L123,44 L131,68 M117,61 L129,61"
+        android:strokeColor="#020617"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- U -->
+    <path
+        android:pathData="M140,44 L140,60 C140,67 154,67 154,60 L154,44"
+        android:strokeColor="#020617"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- R -->
+    <path
+        android:pathData="M164,68 L164,44 L174,44 C181,44 181,54 174,54 L164,54 M172,54 L179,68"
+        android:strokeColor="#020617"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- A -->
+    <path
+        android:pathData="M188,68 L196,44 L204,68 M190,61 L202,61"
+        android:strokeColor="#020617"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    
+    <!-- Gap to AI -->
+    <!-- A -->
+    <path
+        android:pathData="M220,68 L228,44 L236,68 M222,61 L234,61"
+        android:strokeColor="#020617"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- I -->
+    <path
+        android:pathData="M248,44 L248,68 M243,44 L253,44 M243,68 L253,68"
+        android:strokeColor="#020617"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- SUB-BRANDING: "SINCE 2026" (X: 115, Y_baseline: 94, Height: 12, strokeWidth: 2.2) -->
+    <!-- S -->
+    <path
+        android:pathData="M123,83 C118,81 116,84 119,86 C123,88 123,93 116,92"
+        android:strokeColor="#475569"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- I -->
+    <path
+        android:pathData="M131,82 L131,94"
+        android:strokeColor="#475569"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- N -->
+    <path
+        android:pathData="M139,94 L139,82 L148,94 L148,82"
+        android:strokeColor="#475569"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- C -->
+    <path
+        android:pathData="M162,83 C158,82 154,85 154,88 C154,91 158,94 162,93"
+        android:strokeColor="#475569"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- E -->
+    <path
+        android:pathData="M175,82 L168,82 L168,94 L175,94 M168,88 L173,88"
+        android:strokeColor="#475569"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- 2 -->
+    <path
+        android:pathData="M190,84 C190,81 198,81 198,86 L190,94 L198,94"
+        android:strokeColor="#475569"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- 0 -->
+    <path
+        android:pathData="M205,84 C205,81 213,81 213,84 L213,92 C213,95 205,95 205,92 Z"
+        android:strokeColor="#475569"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- 2 -->
+    <path
+        android:pathData="M220,84 C220,81 228,81 228,86 L220,94 L228,94"
+        android:strokeColor="#475569"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- 6 -->
+    <path
+        android:pathData="M243,83 C238,81 235,85 235,89 C235,93 243,93 243,88 C243,84 235,84 235,88"
+        android:strokeColor="#475569"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+</vector>
